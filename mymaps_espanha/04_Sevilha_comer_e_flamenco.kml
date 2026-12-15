@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2"><Document>
+<name>Sevilha – comer e flamenco</name>
+<Style id="s0"><IconStyle><color>ff007CF5</color><scale>1</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle><LabelStyle><scale>0</scale></LabelStyle><LineStyle><color>ff007CF5</color><width>4</width></LineStyle></Style>
+<Folder><name>Sevilha – comer e flamenco</name>
+<Placemark><name>🍷 Bodega Santa Cruz &#x27;Las Columnas&#x27;</name><description><![CDATA[Calle Rodrigo Caro, 1 · tapas no balcão, barato e autêntico.<br>📅 Opção jantar 25/12 (se abrir) / almoço 26/12.]]></description><styleUrl>#s0</styleUrl><Point><coordinates>-5.990767,37.386039,0</coordinates></Point></Placemark>
+<Placemark><name>🍽️ Eslava</name><description><![CDATA[Calle Eslava, 3 (San Lorenzo) · tapas criativas premiadas; fila cedo.]]></description><styleUrl>#s0</styleUrl><Point><coordinates>-5.996924,37.397549,0</coordinates></Point></Placemark>
+<Placemark><name>🍷 Casa Morales</name><description><![CDATA[Calle García de Vinuesa, 11 · bodega de 1850.]]></description><styleUrl>#s0</styleUrl><Point><coordinates>-5.994614,37.386527,0</coordinates></Point></Placemark>
+<Placemark><name>🍽️ Bar Las Golondrinas (Triana)</name><description><![CDATA[Calle Pagés del Corro, 76 · punta de solomillo e champiñones.<br>📅 Almoço 27/12.]]></description><styleUrl>#s0</styleUrl><Point><coordinates>-6.005603,37.384105,0</coordinates></Point></Placemark>
+<Placemark><name>🍷 El Rinconcillo (1670)</name><description><![CDATA[Calle Gerona, 40 · bar mais antigo de Sevilha; espinacas con garbanzos.<br>📅 27/12 noite.]]></description><styleUrl>#s0</styleUrl><Point><coordinates>-5.988294,37.393341,0</coordinates></Point></Placemark>
+<Placemark><name>🍽️ Antigua Abacería de San Lorenzo</name><description><![CDATA[Calle Teodosio, 53 · bar + armazém, aberto o dia todo.<br>💡 Sugestão extra de guias gastronômicos (não está no roteiro) — confirme horário de fim de ano.]]></description><styleUrl>#s0</styleUrl><Point><coordinates>-5.997565,37.397844,0</coordinates></Point></Placemark>
+<Placemark><name>💃 Casa de la Memoria</name><description><![CDATA[Calle Cuna, 6 · flamenco íntimo em pátio de palácio (~100 lugares, esgota).<br>📅 26/12 · 19:00 (opção do roteiro).]]></description><styleUrl>#s0</styleUrl><Point><coordinates>-5.993694,37.392486,0</coordinates></Point></Placemark>
+<Placemark><name>💃 Museo del Baile Flamenco</name><description><![CDATA[Calle Manuel Rojas Marcos · shows diários.<br>📅 26/12 · 19:00 (opção do roteiro).]]></description><styleUrl>#s0</styleUrl><Point><coordinates>-5.991133,37.388949,0</coordinates></Point></Placemark>
+<Placemark><name>💃 Tablao Los Gallos</name><description><![CDATA[Plaza de Santa Cruz, 11 · tablao mais antigo da cidade (1966), ~€38 com bebida.<br>Opção extra de flamenco.]]></description><styleUrl>#s0</styleUrl><Point><coordinates>-5.988686,37.385167,0</coordinates></Point></Placemark>
+<Placemark><name>💃 Teatro Flamenco Triana</name><description><![CDATA[Calle Pureza · show de ~1h, a partir de ~€25. Opção extra de flamenco.]]></description><styleUrl>#s0</styleUrl><Point><coordinates>-6.000608,37.383316,0</coordinates></Point></Placemark>
+</Folder>
+</Document></kml>

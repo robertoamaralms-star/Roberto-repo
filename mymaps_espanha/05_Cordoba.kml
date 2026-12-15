@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2"><Document>
+<name>Córdoba</name>
+<Style id="s0"><IconStyle><color>ffA21F7B</color><scale>1</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle><LabelStyle><scale>0</scale></LabelStyle><LineStyle><color>ffA21F7B</color><width>4</width></LineStyle></Style>
+<Folder><name>Córdoba</name>
+<Placemark><name>🕌 Mesquita-Catedral</name><description><![CDATA[📅 28/12 · 10:00 · 1h30–2h · dez.: seg–sáb 10–18.<br>✅ Grátis seg–sáb 8:30–9:30 (sem guia) → opção 29/12 cedo.<br>Pergunte pela visita noturna 'El Alma de Córdoba'.]]></description><styleUrl>#s0</styleUrl><Point><coordinates>-4.779453,37.879026,0</coordinates></Point></Placemark>
+<Placemark><name>Pátio dos Laranjais + Torre Campanário</name><description><![CDATA[📅 28/12 · 12:30 · sessões da torre a cada 30 min.]]></description><styleUrl>#s0</styleUrl><Point><coordinates>-4.779860,37.879445,0</coordinates></Point></Placemark>
+<Placemark><name>Calleja de las Flores</name><description><![CDATA[📅 28/12 · 16:00 · foto da torre emoldurada.]]></description><styleUrl>#s0</styleUrl><Point><coordinates>-4.779618,37.880353,0</coordinates></Point></Placemark>
+<Placemark><name>Calle Judíos</name><description><![CDATA[📅 28/12 · Judería.]]></description><styleUrl>#s0</styleUrl><Point><coordinates>-4.783429,37.879986,0</coordinates></Point></Placemark>
+<Placemark><name>Plaza de Tiberíades (Maimônides)</name><description><![CDATA[📅 28/12 · estátua de Maimônides.]]></description><styleUrl>#s0</styleUrl><Point><coordinates>-4.783218,37.879399,0</coordinates></Point></Placemark>
+<Placemark><name>Sinagoga</name><description><![CDATA[⚠️ Fecha às segundas (28/12).]]></description><styleUrl>#s0</styleUrl><Point><coordinates>-4.783384,37.879810,0</coordinates></Point></Placemark>
+<Placemark><name>Ponte Romana</name><description><![CDATA[📅 28/12 · 17:30 · entardecer.]]></description><styleUrl>#s0</styleUrl><Point><coordinates>-4.777962,37.876647,0</coordinates></Point></Placemark>
+<Placemark><name>Torre de la Calahorra</name><description><![CDATA[📅 28/12 · melhor vista da Mesquita iluminada.]]></description><styleUrl>#s0</styleUrl><Point><coordinates>-4.776590,37.875627,0</coordinates></Point></Placemark>
+<Placemark><name>🏰 Alcázar dos Reis Cristãos</name><description><![CDATA[📅 29/12 · 08:30 (opcional, antes do trem).<br>⚠️ Fecha às segundas.]]></description><styleUrl>#s0</styleUrl><Point><coordinates>-4.783057,37.875233,0</coordinates></Point></Placemark>
+<Placemark><name>🍽️ Bodegas Campos</name><description><![CDATA[Clássico cordobês: salmorejo e rabo de toro.<br>📅 Opção almoço/jantar 28/12.]]></description><styleUrl>#s0</styleUrl><Point><coordinates>-4.774052,37.880886,0</coordinates></Point></Placemark>
+<Placemark><name>🍽️ Taberna Salinas</name><description><![CDATA[Calle Tundidores, 3 · tradicional e honesta.]]></description><styleUrl>#s0</styleUrl><Point><coordinates>-4.775824,37.884131,0</coordinates></Point></Placemark>
+<Placemark><name>🍽️ Casa Pepe de la Judería</name><description><![CDATA[Calle Romero, 1 · terraço perto da Mesquita.]]></description><styleUrl>#s0</styleUrl><Point><coordinates>-4.781253,37.879742,0</coordinates></Point></Placemark>
+<Placemark><name>🍽️ Taberna El Nº10</name><description><![CDATA[Calle Romero, 10 · salmorejo com jamón e ovo.<br>💡 Sugestão extra de guias gastronômicos (não está no roteiro) — confirme horário de fim de ano.]]></description><styleUrl>#s0</styleUrl><Point><coordinates>-4.781655,37.880008,0</coordinates></Point></Placemark>
+<Placemark><name>🍽️ Bodega San Basilio</name><description><![CDATA[Trio clássico: salmorejo, berenjenas fritas e flamenquín.<br>💡 Sugestão extra de guias gastronômicos (não está no roteiro) — confirme horário de fim de ano.]]></description><styleUrl>#s0</styleUrl><Point><coordinates>-4.783937,37.876001,0</coordinates></Point></Placemark>
+<Placemark><name>🍽️ Casa Rubio</name><description><![CDATA[Puerta de Almodóvar, 5 · salmorejo com jamón.<br>💡 Sugestão extra de guias gastronômicos (não está no roteiro) — confirme horário de fim de ano.]]></description><styleUrl>#s0</styleUrl><Point><coordinates>-4.783824,37.880713,0</coordinates></Point></Placemark>
+<Placemark><name>🛒 Mercado Victoria</name><description><![CDATA[Mercado gastronômico — bom para provar vários pratos.<br>💡 Sugestão extra de guias gastronômicos (não está no roteiro) — confirme horário de fim de ano.]]></description><styleUrl>#s0</styleUrl><Point><coordinates>-4.785426,37.883848,0</coordinates></Point></Placemark>
+</Folder>
+</Document></kml>

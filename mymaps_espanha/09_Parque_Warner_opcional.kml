@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2"><Document>
+<name>🎢 Parque Warner (opcional)</name>
+<Style id="s0"><IconStyle><color>ff2DC0FB</color><scale>1</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle><LabelStyle><scale>0</scale></LabelStyle><LineStyle><color>ff2DC0FB</color><width>4</width></LineStyle></Style>
+<Folder><name>🎢 Parque Warner (opcional)</name>
+<Placemark><name>🎢 Parque Warner Madrid</name><description><![CDATA[San Martín de la Vega · Navidad 2026: 21/11/2026 a 10/01/2027 (não abre todos os dias; fechado 24 e 25/12).<br>Horário referência: dez 12–21h · jan 12–20h.<br>⚠️ Não está no roteiro ainda — confira o calendário em parquewarner.com antes de comprar.]]></description><styleUrl>#s0</styleUrl><Point><coordinates>-3.592826,40.229445,0</coordinates></Point></Placemark>
+<Placemark><name>🚆 1) Embarque: Cercanías Sol</name><description><![CDATA[Do hotel (Gran Vía 47) são ~8 min a pé até a estação de Cercanías Sol.<br>Pegue a linha C-3 sentido Aranjuez e desça em Pinto (~25–30 min).]]></description><styleUrl>#s0</styleUrl><Point><coordinates>-3.703300,40.416900,0</coordinates></Point></Placemark>
+<Placemark><name>🚌 2) Pinto: ônibus 413 (La Veloz)</name><description><![CDATA[Na estação de Pinto pegue o ônibus 413 (La Veloz) até a porta do parque (o 412 também atende).<br>Confira os horários de ida e volta — a volta depende do fechamento do parque.<br>Alternativa: Metrô L3 até Villaverde Bajo-Cruce + ônibus 412.<br>O parque vende combo tren + bus + entrada no site.]]></description><styleUrl>#s0</styleUrl><Point><coordinates>-3.703836,40.242992,0</coordinates></Point></Placemark>
+<Placemark><name>Cercanías C-3 Sol → Pinto</name><description><![CDATA[~25–30 min]]></description><styleUrl>#s0</styleUrl><LineString><tessellate>1</tessellate><coordinates>-3.703300,40.416900,0 -3.703836,40.242992,0</coordinates></LineString></Placemark>
+<Placemark><name>Ônibus 413 Pinto → Parque Warner</name><description><![CDATA[La Veloz]]></description><styleUrl>#s0</styleUrl><LineString><tessellate>1</tessellate><coordinates>-3.703836,40.242992,0 -3.592826,40.229445,0</coordinates></LineString></Placemark>
+</Folder>
+</Document></kml>

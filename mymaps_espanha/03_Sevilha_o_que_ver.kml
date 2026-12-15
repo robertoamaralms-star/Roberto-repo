@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2"><Document>
+<name>Sevilha – o que ver</name>
+<Style id="s0"><IconStyle><color>ff5B18C2</color><scale>1</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle><LabelStyle><scale>0</scale></LabelStyle><LineStyle><color>ff5B18C2</color><width>4</width></LineStyle></Style>
+<Folder><name>Sevilha – o que ver</name>
+<Placemark><name>Real Alcázar</name><description><![CDATA[📅 26/12 · 09:30 (abertura) · ~2h30<br>Inverno 9:30–17:00 · ~€14,50 · compre horário marcado online (alcazarsevilla.org). Leve passaporte.<br>Fechado em 25/12.]]></description><styleUrl>#s0</styleUrl><Point><coordinates>-5.990183,37.383210,0</coordinates></Point></Placemark>
+<Placemark><name>Patio de Banderas</name><description><![CDATA[📅 26/12 · 12:15 · foto clássica da Giralda no fim do pátio.]]></description><styleUrl>#s0</styleUrl><Point><coordinates>-5.991303,37.384831,0</coordinates></Point></Placemark>
+<Placemark><name>Catedral de Sevilha + Giralda</name><description><![CDATA[📅 26/12 · 12:30 · ~1h15 · €13 online.<br>Túmulo de Colombo; subida da Giralda em rampas. Domingo só à tarde.]]></description><styleUrl>#s0</styleUrl><Point><coordinates>-5.993141,37.385915,0</coordinates></Point></Placemark>
+<Placemark><name>Plaza de Santa Cruz</name><description><![CDATA[📅 26/12 · 16:30 · passeio pelo Barrio de Santa Cruz.]]></description><styleUrl>#s0</styleUrl><Point><coordinates>-5.988455,37.385192,0</coordinates></Point></Placemark>
+<Placemark><name>Callejón del Agua</name><description><![CDATA[📅 26/12 · Barrio de Santa Cruz.]]></description><styleUrl>#s0</styleUrl><Point><coordinates>-5.989465,37.384499,0</coordinates></Point></Placemark>
+<Placemark><name>Plaza de Doña Elvira</name><description><![CDATA[📅 26/12 · Barrio de Santa Cruz.]]></description><styleUrl>#s0</styleUrl><Point><coordinates>-5.990587,37.384841,0</coordinates></Point></Placemark>
+<Placemark><name>Hospital de los Venerables</name><description><![CDATA[📅 26/12 · exterior.]]></description><styleUrl>#s0</styleUrl><Point><coordinates>-5.990332,37.385240,0</coordinates></Point></Placemark>
+<Placemark><name>Plaza de España</name><description><![CDATA[📅 27/12 · 10:00 · azulejos de cada província, barquinho. Grátis.]]></description><styleUrl>#s0</styleUrl><Point><coordinates>-5.985650,37.376903,0</coordinates></Point></Placemark>
+<Placemark><name>Parque de María Luisa</name><description><![CDATA[📅 27/12 · junto à Plaza de España.]]></description><styleUrl>#s0</styleUrl><Point><coordinates>-5.988794,37.374771,0</coordinates></Point></Placemark>
+<Placemark><name>Torre del Oro</name><description><![CDATA[📅 27/12 · 12:00 · caminhada pela beira-rio.]]></description><styleUrl>#s0</styleUrl><Point><coordinates>-5.996316,37.382403,0</coordinates></Point></Placemark>
+<Placemark><name>Plaza de Toros de la Maestranza</name><description><![CDATA[📅 27/12 · exterior.]]></description><styleUrl>#s0</styleUrl><Point><coordinates>-5.998423,37.385959,0</coordinates></Point></Placemark>
+<Placemark><name>Ponte de Triana (Isabel II)</name><description><![CDATA[📅 27/12 · 13:00 · atravessar para Triana.]]></description><styleUrl>#s0</styleUrl><Point><coordinates>-6.002431,37.386278,0</coordinates></Point></Placemark>
+<Placemark><name>Mercado de Triana</name><description><![CDATA[📅 27/12 · 13:00 · mercado + tapas.]]></description><styleUrl>#s0</styleUrl><Point><coordinates>-6.003550,37.385750,0</coordinates></Point></Placemark>
+<Placemark><name>Calle Betis</name><description><![CDATA[📅 27/12 · beira-rio de Triana.]]></description><styleUrl>#s0</styleUrl><Point><coordinates>-5.999693,37.383296,0</coordinates></Point></Placemark>
+<Placemark><name>Calle Alfarería (cerâmica)</name><description><![CDATA[📅 27/12 · oficinas de cerâmica de Triana.]]></description><styleUrl>#s0</styleUrl><Point><coordinates>-6.005527,37.385855,0</coordinates></Point></Placemark>
+<Placemark><name>Metropol Parasol (Las Setas)</name><description><![CDATA[📅 27/12 · 17:00 · passarela ao pôr do sol (~18h). Compre horário no site oficial.]]></description><styleUrl>#s0</styleUrl><Point><coordinates>-5.991853,37.393119,0</coordinates></Point></Placemark>
+<Placemark><name>Plaza Nueva</name><description><![CDATA[📅 25/12 · 20:30 · luzes de Natal (Av. de la Constitución → Plaza Nueva → Calle Tetuán).]]></description><styleUrl>#s0</styleUrl><Point><coordinates>-5.995114,37.388611,0</coordinates></Point></Placemark>
+<Placemark><name>Calle Tetuán</name><description><![CDATA[📅 25/12 · luzes de Natal.]]></description><styleUrl>#s0</styleUrl><Point><coordinates>-5.995117,37.390057,0</coordinates></Point></Placemark>
+</Folder>
+</Document></kml>

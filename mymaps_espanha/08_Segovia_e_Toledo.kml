@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2"><Document>
+<name>Segóvia e Toledo</name>
+<Style id="s0"><IconStyle><color>ff3C8E38</color><scale>1</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle><LabelStyle><scale>0</scale></LabelStyle><LineStyle><color>ff3C8E38</color><width>4</width></LineStyle></Style>
+<Folder><name>Segóvia e Toledo</name>
+<Placemark><name>Aqueduto de Segóvia</name><description><![CDATA[📅 30/12 · 09:45 · suba a escadaria lateral para a vista de cima.]]></description><styleUrl>#s0</styleUrl><Point><coordinates>-4.109304,40.943613,0</coordinates></Point></Placemark>
+<Placemark><name>Plaza Mayor (Segóvia)</name><description><![CDATA[📅 30/12 · 10:30 · via Calle Real.]]></description><styleUrl>#s0</styleUrl><Point><coordinates>-4.123986,40.950329,0</coordinates></Point></Placemark>
+<Placemark><name>Catedral de Segóvia</name><description><![CDATA[📅 30/12 · 'dama das catedrais'.]]></description><styleUrl>#s0</styleUrl><Point><coordinates>-4.125376,40.950122,0</coordinates></Point></Placemark>
+<Placemark><name>🏰 Alcázar de Segóvia</name><description><![CDATA[📅 30/12 · 11:30 · 10–18h · Torre de Juan II (152 degraus).]]></description><styleUrl>#s0</styleUrl><Point><coordinates>-4.132177,40.952478,0</coordinates></Point></Placemark>
+<Placemark><name>🐖 Mesón de Cándido</name><description><![CDATA[📅 30/12 · 14:00 · cochinillo aos pés do Aqueduto.]]></description><styleUrl>#s0</styleUrl><Point><coordinates>-4.117886,40.947658,0</coordinates></Point></Placemark>
+<Placemark><name>🐖 Restaurante José María</name><description><![CDATA[Calle Cronista Lecea, 11 · cochinillo + vinhos de Castela.]]></description><styleUrl>#s0</styleUrl><Point><coordinates>-4.122729,40.950500,0</coordinates></Point></Placemark>
+<Placemark><name>Plaza de Zocodover (Toledo)</name><description><![CDATA[📅 02/01 · ponto de chegada.]]></description><styleUrl>#s0</styleUrl><Point><coordinates>-4.021421,39.859476,0</coordinates></Point></Placemark>
+<Placemark><name>⛪ Catedral Primada de Toledo</name><description><![CDATA[📅 02/01 · 10:00 · 1h30 · ~€12. O Transparente, El Greco.]]></description><styleUrl>#s0</styleUrl><Point><coordinates>-4.024268,39.856908,0</coordinates></Point></Placemark>
+<Placemark><name>Igreja de Santo Tomé</name><description><![CDATA[📅 02/01 · 12:00 · 'O Enterro do Conde de Orgaz'.]]></description><styleUrl>#s0</styleUrl><Point><coordinates>-4.028196,39.856750,0</coordinates></Point></Placemark>
+<Placemark><name>Sinagoga de Santa María la Blanca</name><description><![CDATA[📅 02/01.]]></description><styleUrl>#s0</styleUrl><Point><coordinates>-4.030286,39.856958,0</coordinates></Point></Placemark>
+<Placemark><name>Mosteiro de San Juan de los Reyes</name><description><![CDATA[📅 02/01.]]></description><styleUrl>#s0</styleUrl><Point><coordinates>-4.031932,39.857822,0</coordinates></Point></Placemark>
+<Placemark><name>📸 Mirador del Valle</name><description><![CDATA[📅 02/01 · 16:00 · cartão-postal de Toledo (táxi ~10 min).]]></description><styleUrl>#s0</styleUrl><Point><coordinates>-4.022511,39.850370,0</coordinates></Point></Placemark>
+<Placemark><name>🍬 Confitería Santo Tomé (mazapán)</name><description><![CDATA[📅 02/01 · 17:30.]]></description><styleUrl>#s0</styleUrl><Point><coordinates>-4.027416,39.856822,0</coordinates></Point></Placemark>
+<Placemark><name>🍺 La Abadía</name><description><![CDATA[Plaza San Nicolás, 3 · cervejaria em caves medievais.]]></description><styleUrl>#s0</styleUrl><Point><coordinates>-4.022895,39.859950,0</coordinates></Point></Placemark>
+<Placemark><name>🍽️ Adolfo</name><description><![CDATA[Calle del Hombre de Palo, 7 · alta cozinha toledana.]]></description><styleUrl>#s0</styleUrl><Point><coordinates>-4.023993,39.857988,0</coordinates></Point></Placemark>
+</Folder>
+</Document></kml>

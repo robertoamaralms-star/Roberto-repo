@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2"><Document>
+<name>🚆 Trens e estações</name>
+<Style id="s0"><IconStyle><color>ff645A45</color><scale>1</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle><LabelStyle><scale>0</scale></LabelStyle><LineStyle><color>ff645A45</color><width>4</width></LineStyle></Style>
+<Folder><name>🚆 Trens e estações</name>
+<Placemark><name>🚆 Madrid Puerta de Atocha</name><description><![CDATA[25/12 ~15:00 trem para Sevilha (~2h40) ⚠️ depende do AVE.<br>29/12 chegada de Córdoba.<br>02/01 Avant para Toledo (09:00).<br>Jardim tropical no saguão antigo.]]></description><styleUrl>#s0</styleUrl><Point><coordinates>-3.692107,40.406030,0</coordinates></Point></Placemark>
+<Placemark><name>🚆 Sevilla Santa Justa</name><description><![CDATA[25/12 chegada de Madri (~18:00) · táxi ao hotel 10–15 min.<br>28/12 08:00 Avant para Córdoba (~45 min).]]></description><styleUrl>#s0</styleUrl><Point><coordinates>-5.974137,37.392953,0</coordinates></Point></Placemark>
+<Placemark><name>🚆 Córdoba Julio Anguita</name><description><![CDATA[28/12 chegada de Sevilha.<br>29/12 ~11:30 trem para Madri (~1h50) ⚠️ depende do AVE — Plano B: ônibus Socibus/Alsa.]]></description><styleUrl>#s0</styleUrl><Point><coordinates>-4.789516,37.888510,0</coordinates></Point></Placemark>
+<Placemark><name>🚆 Madrid Chamartín</name><description><![CDATA[30/12 08:30 trem rápido para Segovia-Guiomar (~30 min).<br>Volta ~17:30 + Cercanías até Atocha.]]></description><styleUrl>#s0</styleUrl><Point><coordinates>-3.682600,40.472200,0</coordinates></Point></Placemark>
+<Placemark><name>🚆 Segovia-Guiomar</name><description><![CDATA[30/12 · estação AVE fora do centro: ônibus urbano até o Aqueduto (~15 min) ou táxi.]]></description><styleUrl>#s0</styleUrl><Point><coordinates>-4.094761,40.910140,0</coordinates></Point></Placemark>
+<Placemark><name>🚆 Estação de Toledo</name><description><![CDATA[02/01 · da estação: ônibus urbano ou táxi até Zocodover (a pé ~20 min de subida).]]></description><styleUrl>#s0</styleUrl><Point><coordinates>-4.011200,39.862377,0</coordinates></Point></Placemark>
+<Placemark><name>25/12 Madri → Sevilha (~2h40)</name><description><![CDATA[AVE/Iryo/Ouigo ⚠️ ver Plano A/B do roteiro.]]></description><styleUrl>#s0</styleUrl><LineString><tessellate>1</tessellate><coordinates>-3.692107,40.406030,0 -5.974137,37.392953,0</coordinates></LineString></Placemark>
+<Placemark><name>28/12 Sevilha → Córdoba (~45 min)</name><description><![CDATA[Avant 08:00.]]></description><styleUrl>#s0</styleUrl><LineString><tessellate>1</tessellate><coordinates>-5.974137,37.392953,0 -4.789516,37.888510,0</coordinates></LineString></Placemark>
+<Placemark><name>29/12 Córdoba → Madri (~1h50)</name><description><![CDATA[~11:30 ⚠️ depende do AVE.]]></description><styleUrl>#s0</styleUrl><LineString><tessellate>1</tessellate><coordinates>-4.789516,37.888510,0 -3.692107,40.406030,0</coordinates></LineString></Placemark>
+<Placemark><name>30/12 Madri ⇄ Segóvia (~30 min)</name><description><![CDATA[Chamartín ⇄ Segovia-Guiomar.]]></description><styleUrl>#s0</styleUrl><LineString><tessellate>1</tessellate><coordinates>-3.682600,40.472200,0 -4.094761,40.910140,0</coordinates></LineString></Placemark>
+<Placemark><name>02/01 Madri ⇄ Toledo (~35 min)</name><description><![CDATA[Avant Atocha ⇄ Toledo.]]></description><styleUrl>#s0</styleUrl><LineString><tessellate>1</tessellate><coordinates>-3.692107,40.406030,0 -4.011200,39.862377,0</coordinates></LineString></Placemark>
+</Folder>
+</Document></kml>

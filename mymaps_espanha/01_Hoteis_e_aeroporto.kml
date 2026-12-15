@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2"><Document>
+<name>🛏️ Hotéis e aeroporto</name>
+<Style id="s0"><IconStyle><color>ffD18802</color><scale>1</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle><LabelStyle><scale>0</scale></LabelStyle><LineStyle><color>ffD18802</color><width>4</width></LineStyle></Style>
+<Folder><name>🛏️ Hotéis e aeroporto</name>
+<Placemark><name>🛏️ CSE Casa Catedral (Sevilha)</name><description><![CDATA[Calle Miguel Mañara, 4 · Sevilha<br>Check-in 25/12 15h00 · Check-out 28/12 12h00<br>Itinerário: 72081934449760<br>Também aparece em alguns apps como 'Boutique Voluve Sevilla'.]]></description><styleUrl>#s0</styleUrl><Point><coordinates>-5.992352,37.384283,0</coordinates></Point></Placemark>
+<Placemark><name>🛏️ Vitium Córdoba</name><description><![CDATA[Calle Cardenal González · Judería, Córdoba<br>Check-in 28/12 14h00 · Check-out 29/12 12h00<br>Itinerário: 72081934077946]]></description><styleUrl>#s0</styleUrl><Point><coordinates>-4.776453,37.879739,0</coordinates></Point></Placemark>
+<Placemark><name>🛏️ Smartr Madrid Gran Vía 47</name><description><![CDATA[Gran Vía, 47 · Madri<br>Check-in 29/12 15h00 · Check-out 03/01 11h00<br>Itinerário: 72081933943171<br>Estação de Cercanías mais próxima: Sol (~8 min a pé). Metrô Callao/Santo Domingo ao lado.]]></description><styleUrl>#s0</styleUrl><Point><coordinates>-3.707537,40.421045,0</coordinates></Point></Placemark>
+<Placemark><name>✈️ Aeroporto Madrid-Barajas T4</name><description><![CDATA[Chegada 25/12 às 10:50 (Iberia).<br>Volta 03/01 às 13:50 (LATAM, confirmar terminal) → GRU 20:35.<br>T4 → Atocha: Cercanías C1 (~30 min) ou táxi tarifa fixa ~€33.]]></description><styleUrl>#s0</styleUrl><Point><coordinates>-3.592126,40.491359,0</coordinates></Point></Placemark>
+</Folder>
+</Document></kml>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2"><Document>
+<name>Madri – o que ver</name>
+<Style id="s0"><IconStyle><color>ffD27619</color><scale>1</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle><LabelStyle><scale>0</scale></LabelStyle><LineStyle><color>ffD27619</color><width>4</width></LineStyle></Style>
+<Folder><name>Madri – o que ver</name>
+<Placemark><name>Puerta del Sol (Km 0 + Urso e o Medronheiro)</name><description><![CDATA[📅 29/12 · 15:30 · início da caminhada.<br>🎆 30/12 preúvas · 31/12 réveillon (12 uvas). Estação Sol fecha a partir de ~18h em 30 e 31/12.]]></description><styleUrl>#s0</styleUrl><Point><coordinates>-3.703876,40.416863,0</coordinates></Point></Placemark>
+<Placemark><name>Plaza Mayor</name><description><![CDATA[📅 29/12 · mercado de Natal.]]></description><styleUrl>#s0</styleUrl><Point><coordinates>-3.706997,40.415395,0</coordinates></Point></Placemark>
+<Placemark><name>🛒 Mercado de San Miguel</name><description><![CDATA[📅 29/12 · uma taça de vermute. Também opção de tapas antes do réveillon.]]></description><styleUrl>#s0</styleUrl><Point><coordinates>-3.709015,40.415374,0</coordinates></Point></Placemark>
+<Placemark><name>Plaza de Oriente</name><description><![CDATA[📅 29/12 · fachada do Palácio Real.]]></description><styleUrl>#s0</styleUrl><Point><coordinates>-3.713202,40.418337,0</coordinates></Point></Placemark>
+<Placemark><name>🏰 Palácio Real</name><description><![CDATA[📅 31/12 · 10:00 · 1h30 · ~€14. Em 31/12 fecha às 15h.<br>Compre o horário das 10:00 em tickets.patrimonionacional.es.]]></description><styleUrl>#s0</styleUrl><Point><coordinates>-3.713622,40.416740,0</coordinates></Point></Placemark>
+<Placemark><name>Catedral de la Almudena</name><description><![CDATA[📅 29/12 · ao lado do Palácio.]]></description><styleUrl>#s0</styleUrl><Point><coordinates>-3.714589,40.415711,0</coordinates></Point></Placemark>
+<Placemark><name>Jardines de Sabatini</name><description><![CDATA[📅 31/12 · 11:45.]]></description><styleUrl>#s0</styleUrl><Point><coordinates>-3.713977,40.420561,0</coordinates></Point></Placemark>
+<Placemark><name>Campo del Moro</name><description><![CDATA[📅 31/12 · vista do Palácio de baixo.]]></description><styleUrl>#s0</styleUrl><Point><coordinates>-3.717772,40.418076,0</coordinates></Point></Placemark>
+<Placemark><name>Calle de las Huertas (Barrio de las Letras)</name><description><![CDATA[📅 29/12 · 17:10 · frases de escritores no chão. 01/01 também.]]></description><styleUrl>#s0</styleUrl><Point><coordinates>-3.694723,40.412914,0</coordinates></Point></Placemark>
+<Placemark><name>🖼️ Museu do Prado</name><description><![CDATA[📅 29/12 · fila 17:40 na Puerta de los Jerónimos · GRÁTIS 18–20h.<br>Roteiro: Las Meninas (sala 12) → Goya → Jardim das Delícias.<br>Opcional 02/01 18–20h.]]></description><styleUrl>#s0</styleUrl><Point><coordinates>-3.692041,40.413792,0</coordinates></Point></Placemark>
+<Placemark><name>🖼️ Museu Reina Sofía (Guernica)</name><description><![CDATA[📅 30/12 · GRÁTIS 19–21h (reserve online).<br>Guernica na sala 206. Fecha terças, 31/12 e 01/01.]]></description><styleUrl>#s0</styleUrl><Point><coordinates>-3.694422,40.408049,0</coordinates></Point></Placemark>
+<Placemark><name>🖼️ Museu Thyssen-Bornemisza</name><description><![CDATA[Não está no roteiro (grátis só às segundas 12–16h). Fecha 01/01.]]></description><styleUrl>#s0</styleUrl><Point><coordinates>-3.694932,40.416216,0</coordinates></Point></Placemark>
+<Placemark><name>🌳 Retiro – Lago e monumento a Alfonso XII</name><description><![CDATA[📅 31/12 · 12:30 · barquinho a remo.]]></description><styleUrl>#s0</styleUrl><Point><coordinates>-3.683067,40.417314,0</coordinates></Point></Placemark>
+<Placemark><name>🌳 Palácio de Cristal (Retiro)</name><description><![CDATA[📅 31/12.]]></description><styleUrl>#s0</styleUrl><Point><coordinates>-3.682065,40.413598,0</coordinates></Point></Placemark>
+<Placemark><name>Edifício Metrópolis (Gran Vía)</name><description><![CDATA[📅 01/01 · 13:00 · caminhada Gran Vía → Cibeles → Alcalá.]]></description><styleUrl>#s0</styleUrl><Point><coordinates>-3.697386,40.418766,0</coordinates></Point></Placemark>
+<Placemark><name>Plaza de Cibeles</name><description><![CDATA[📅 01/01.]]></description><styleUrl>#s0</styleUrl><Point><coordinates>-3.692547,40.419413,0</coordinates></Point></Placemark>
+<Placemark><name>Puerta de Alcalá</name><description><![CDATA[📅 01/01.]]></description><styleUrl>#s0</styleUrl><Point><coordinates>-3.688728,40.419976,0</coordinates></Point></Placemark>
+<Placemark><name>🌅 Templo de Debod</name><description><![CDATA[📅 01/01 · 17:30 · pôr do sol (~17:55). Grátis.]]></description><styleUrl>#s0</styleUrl><Point><coordinates>-3.717613,40.424069,0</coordinates></Point></Placemark>
+<Placemark><name>🍸 Círculo de Bellas Artes (rooftop)</name><description><![CDATA[📅 01/01 · 18:30 · confirmar abertura no feriado.]]></description><styleUrl>#s0</styleUrl><Point><coordinates>-3.696082,40.418721,0</coordinates></Point></Placemark>
+<Placemark><name>Casa-Museu Lope de Vega (Barrio de las Letras)</name><description><![CDATA[📅 01/01 · Barrio de las Letras (a placa da casa de Cervantes fica na mesma rua).]]></description><styleUrl>#s0</styleUrl><Point><coordinates>-3.697436,40.414401,0</coordinates></Point></Placemark>
+<Placemark><name>Calle de la Cava Baja (La Latina)</name><description><![CDATA[📅 01/01 noite · rua de tapas. Também opção antes do réveillon.]]></description><styleUrl>#s0</styleUrl><Point><coordinates>-3.709246,40.412364,0</coordinates></Point></Placemark>
+<Placemark><name>🛒 Mercado de Chamberí</name><description><![CDATA[Mercado de bairro com bancas gourmet.<br>📱 Indicação do Instagram (conversa 'Espanha').]]></description><styleUrl>#s0</styleUrl><Point><coordinates>-3.697515,40.436158,0</coordinates></Point></Placemark>
+</Folder>
+</Document></kml>
